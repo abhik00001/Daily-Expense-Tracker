@@ -1,0 +1,16 @@
+----------- Backend -------------
+django 
+djangorestframework
+corsheaders  "pip install django-cors-headers"
+pillow
+pip install djangorestframework-simplejwt
+
+
+----------- Frontend -------
+
+npx create vite@latest 
+npm install react-router-dom bootstrap react-toastify
+npm install chart.js react-chartjs-2
+
+git remove crlf warning
+git config core.autocrlf false
